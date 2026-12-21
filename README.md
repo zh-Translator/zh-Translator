@@ -15,8 +15,6 @@ Hi there! Just a translator (zh-CN & zh-TW) - and I also build a few small Andro
 Send it my way! (๑•̀ㅂ•́)و✧ 
 I mainly translate projects recommended by the community. I usually use AI chatbots or direct web searches to find them.
 
-👉 **[Click here to submit a Translation Request](https://github.com/zh-Translator/zh-Translator/issues/)**
-
 > 💡 **Open Source Spirit (100% Free)**
 > I do this for fun and to support the community. **Never will I charge you a penny.**
 > Using AI Agents for drafting and manual editing for quality, I can usually finish standard projects in **20 mins to 2 hours** (depending on complexity). 
