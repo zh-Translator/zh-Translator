@@ -9,7 +9,7 @@ Hi there! Just a translator (zh-CN & zh-TW) - and I also build a few small Andro
 ### ⏰ Schedule
 | Item | Details |
 | :--- | :--- |
-| **Working Days** | Weekends only (Online hours are completely random) |
+| **Availability** | Weekends only (hours may vary) |
 | **Offline Notice** | May go offline randomly for homework or other stuff. |
 
 > 💡 **About my translations**
