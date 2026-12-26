@@ -1,3 +1,5 @@
+**English** | [简体中文](README.zh-CN.md)
+
 Hi there! Just a translator (zh-CN & zh-TW) - and I also build a few small Android apps. (◍•ᴗ•◍)
 
 ### 📌 Focus
